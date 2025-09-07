@@ -1,0 +1,6 @@
+/* Désactive l'animation pour la propriété overflow */
+.cdk-accordion .mat-expansion-panel-content,
+.nz-collapse > .nz-collapse-item > .nz-collapse-item-content {
+  overflow: hidden !important;
+}
+

@@ -1,0 +1,196 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|d:\\_asa\\_git\\poc\\varotra1\\salesapi\\src\\salesapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|solutionrelative:src\\salesapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|d:\\_asa\\_git\\poc\\varotra1\\salesapi\\src\\salesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|solutionrelative:src\\salesapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|d:\\_asa\\_git\\poc\\varotra1\\salesapi\\src\\salesapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|solutionrelative:src\\salesapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|d:\\_asa\\_git\\poc\\varotra1\\salesapi\\src\\salesapi\\controllers\\commercialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|solutionrelative:src\\salesapi\\controllers\\commercialscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|d:\\_asa\\_git\\poc\\varotra1\\salesapi\\src\\salesapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|solutionrelative:src\\salesapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|d:\\_asa\\_git\\poc\\varotra1\\salesapi\\src\\salesapi\\dtos\\commercialdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|solutionrelative:src\\salesapi\\dtos\\commercialdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|d:\\_asa\\_git\\poc\\varotra1\\salesapi\\src\\salesapi\\models\\commercial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|solutionrelative:src\\salesapi\\models\\commercial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|d:\\_asa\\_git\\poc\\varotra1\\salesapi\\src\\salesapi\\controllers\\addressescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|solutionrelative:src\\salesapi\\controllers\\addressescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|d:\\_asa\\_git\\poc\\varotra1\\salesapi\\src\\salesapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{11111111-2222-3333-4444-555555555555}|src\\SalesApi\\SalesApi.csproj|solutionrelative:src\\salesapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\SalesApi\\Properties\\launchSettings.json",
+              "ToolTip": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\SalesApi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-07T19:20:29.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\SalesApi\\appsettings.Development.json",
+              "ToolTip": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\appsettings.Development.json",
+              "RelativeToolTip": "src\\SalesApi\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-07T17:21:52.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CommercialDtos.cs",
+              "DocumentMoniker": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Dtos\\CommercialDtos.cs",
+              "RelativeDocumentMoniker": "src\\SalesApi\\Dtos\\CommercialDtos.cs",
+              "ToolTip": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Dtos\\CommercialDtos.cs",
+              "RelativeToolTip": "src\\SalesApi\\Dtos\\CommercialDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:18:52.99Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CommercialsController.cs",
+              "DocumentMoniker": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Controllers\\CommercialsController.cs",
+              "RelativeDocumentMoniker": "src\\SalesApi\\Controllers\\CommercialsController.cs",
+              "ToolTip": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Controllers\\CommercialsController.cs",
+              "RelativeToolTip": "src\\SalesApi\\Controllers\\CommercialsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:05:05.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AddressesController.cs",
+              "DocumentMoniker": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Controllers\\AddressesController.cs",
+              "RelativeDocumentMoniker": "src\\SalesApi\\Controllers\\AddressesController.cs",
+              "ToolTip": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Controllers\\AddressesController.cs",
+              "RelativeToolTip": "src\\SalesApi\\Controllers\\AddressesController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:04:26.916Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Commercial.cs",
+              "DocumentMoniker": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Models\\Commercial.cs",
+              "RelativeDocumentMoniker": "src\\SalesApi\\Models\\Commercial.cs",
+              "ToolTip": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Models\\Commercial.cs",
+              "RelativeToolTip": "src\\SalesApi\\Models\\Commercial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:03:38.452Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "src\\SalesApi\\Data\\AppDbContext.cs",
+              "ToolTip": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "src\\SalesApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T17:03:27.511Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\SalesApi\\appsettings.json",
+              "ToolTip": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\appsettings.json",
+              "RelativeToolTip": "src\\SalesApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-07T16:53:18.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Program.cs",
+              "RelativeDocumentMoniker": "src\\SalesApi\\Program.cs",
+              "ToolTip": "D:\\_asa\\_Git\\poc\\varotra1\\SalesApi\\src\\SalesApi\\Program.cs",
+              "RelativeToolTip": "src\\SalesApi\\Program.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-07T16:53:11.728Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
